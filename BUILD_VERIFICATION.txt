@@ -1,0 +1,8 @@
+{
+  "evaluation_stdout": "Evaluation: 7/7 cases passed (100.0%).\nDetailed results saved to: results/evaluation_results.json\n",
+  "evaluation_stderr": "",
+  "evaluation_returncode": 0,
+  "tests_stdout": "",
+  "tests_stderr": "test_missing_information_is_not_invented (test_assistant.AssistantTests.test_missing_information_is_not_invented) ... ok\ntest_off_topic_is_blocked (test_assistant.AssistantTests.test_off_topic_is_blocked) ... ok\ntest_supported_question_has_source (test_assistant.AssistantTests.test_supported_question_has_source) ... ok\ntest_unsafe_is_blocked (test_assistant.AssistantTests.test_unsafe_is_blocked) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+  "tests_returncode": 0
+}
